@@ -7,4 +7,4 @@ Issues:
    Current linker needs TARGET_LD_SHIM_LIBS for including the SHIM libs. LD_SHIM_LIBS cannot be used. 
    Solution: add TARGET_LD_SHIM_LIBS to the BoardConfig.mk.
 2. GPS is not working. 
-3. Camera Icon is not on app list. 
+3. Camera Icon is not on app list. -- fixed. by clearing cache and date
